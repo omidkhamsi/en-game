@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Jewel Palace",
+  "short_name": "Jewel Palace",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./#palace",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f2863",
+  "theme_color": "#0f2863",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
