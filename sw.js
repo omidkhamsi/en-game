@@ -1,7 +1,7 @@
 // A separate cache for each GitHub Pages project on this origin.
 const root = self.registration.scope;
 const prefix = 'english-life-' + root + ':';
-const version = prefix + '1-standalone';
+const version = prefix + '2-garden';
 const page = new URL('./index.html', root).href;
 const assets = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.webp'].map(file => new URL(file, root).href);
 self.addEventListener('install', event => {
